@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mirian &amp; Kefren — 2 Años y 10 Meses</title>
+    <meta
+      name="description"
+      content="Carta y memorial romántico por los 2 años y 10 meses de amor de Mirian y Kefren, celebrado el 17 de diciembre de 2026."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="petals-layer" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#inicio" class="brand">Mirian &amp; Kefren</a>
+
+        <nav class="main-nav" aria-label="Secciones del aniversario">
+          <a href="#carta">Carta</a>
+          <a href="#recuerdos">Recuerdos</a>
+          <a href="#capsula">Cápsula</a>
+          <a href="#razones">Razones</a>
+          <a href="#cancion">Canción</a>
+        </nav>
+
+        <button type="button" class="btn btn-primary" data-open-letter>
+          Abrir Carta
+        </button>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <!-- Portada -->
+      <section class="hero-wrap">
+        <div class="container hero">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="kicker">
+                <span>17 de diciembre de 2026</span>
+                <span aria-hidden="true">·</span>
+                <span>2 años y 10 meses</span>
+                <span aria-hidden="true">·</span>
+                <span>Edición Romántica</span>
+              </div>
+
+              <h1>Dos años y diez meses eligiéndonos con el alma entera</h1>
+
+              <p class="hero-text">
+                Hoy cumplimos treinta y cuatro meses juntos, se que tenemos problemas y peleas; pero siempre estaremos juntos de la mano. Te amo inmensamente y sabes lo tan importante que siempre seras para mi, te hice esto pensando en nosotros, te amo y feliz aniversario mi reina, esto servira como un guarda recuerdos solamente nuestro.
+              </p>
+
+              <div class="hero-actions">
+                <button type="button" class="btn btn-primary btn-lg" data-open-letter>
+                  Leer nuestra carta de aniversario
+                </button>
+              </div>
+            </div>
+
+            <figure class="hero-media">
+              <div class="media-frame hero-frame">
+                <img
+                  id="hero-photo"
+                  src="assets/foto-principal.jpg"
+                  alt="Foto principal romántica de Mirian y Kefren"
+                />
+              </div>
+              <figcaption class="caption-row">
+                <span class="caption">Fig. 1 — Nuestro amor inicio desde el 17 de febrero de 2024.</span>
+                <label class="inline-upload">
+                  Haz click aqui si deseas cambiar nuestra fotito amor
+                  <input type="file" id="hero-upload" accept="image/*" hidden />
+                </label>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="milestones">
+            <div class="milestone">
+              <p class="label">Nuestro Aniversario</p>
+              <p class="value">2 años · 10 meses</p>
+              <p class="sub">34 meses de amor puro &lt;3</p>
+            </div>
+            <div class="milestone">
+              <p class="label">Días Juntos</p>
+              <p class="value accent" id="elapsed-days">1,034 días</p>
+              <p class="sub" id="elapsed-clock">00h · 00m · 00s latiendo juntos</p>
+            </div>
+            <div class="milestone">
+              <p class="label">Fecha de Hoy</p>
+              <p class="value">17 Dic 2026</p>
+              <p class="sub">Celebración del mes treinta y cuatro</p>
+            </div>
+            <div class="milestone">
+              <p class="label">Nuestro Próximo Año</p>
+              <p class="value">2 meses</p>
+              <p class="sub">Rumbo a los 3 años el 17 de febrero</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Carta sellada -->
+      <section id="carta" class="band">
+        <div class="container narrow">
+          <div class="section-head center">
+            <p class="label">Carta Escrita Hoy · 24 de Diciembre de 2026 (Perdon la demora) </p>
+            <h2>Juntos a pesar de todos los problemas </h2>
+          </div>
+
+          <div class="letter-card">
+            <div class="letter-top">
+              <span class="label">Mirian &amp; Kefren · Mes 34</span>
+              <button type="button" class="btn btn-primary" id="toggle-letter-btn">
+                <span id="toggle-letter-label">Romper el sello y leer</span>
+              </button>
+            </div>
+
+            <div id="letter-sealed" class="letter-sealed">
+              <button type="button" id="wax-seal-btn" class="wax-seal" aria-label="Abrir carta">
+                ♥
+              </button>
+              <p class="sealed-quote">
+                “Dos años y diez meses guardados en palabras que nacen del corazón.”
+              </p>
+              <p class="sealed-hint">
+                Toca el sello carmesí para abrir nuestra carta del 17 de diciembre de 2026.
+              </p>
+            </div>
+
+            <article id="letter-open" class="letter-body" hidden>
+              <p class="salutation">Mi amor, hoy celebramos 2 años y 10 meses:</p>
+              <p class="drop-cap">
+                Hoy (bueno el jueves pasado ) celebramos dos años y diez meses juntos, y al mirar atrás siento una alegria enorme, orgullo y agradecimiento que no me cabe en el pecho. No ha sido un camino perfecto ni vacío de tormentas; hemos tenido problemas, días difíciles y momentos en los que nos ha tocado aprender a las malas. Pero lo que más amo de nosotros es que nunca nos hemos soltado de verdad; siempre nos caemos, hablamos, nos entendemos y nos levantamos otra vez.
+              </p>
+              <p>
+                Gracias por cada recuerdo hermoso que hemos construido, por las risas de la nada, por los silencios comodos en mis brazos y por hacer que lo cotidiano se sienta distinto. La verdad es que nunca quisiera perderte. Eres mi vida entera, mi lugar seguro y la persona a la que sigo eligiendo incluso cuando todo pesa y me hagas renegar terriblemente xD.
+              </p>
+              <p>
+                Te amo con todo lo que soy, y mi mayor deseo es que sigamos siendo siempre un equipo, pase lo que pase. Quiero seguir caminando a tu lado hasta que ese futuro que tanto imaginamos se vuelva realidad; formar nuestra familia, construir nuestro hogar y despertar cada día sabiendo que llegamos juntos.
+                Feliz aniversario, Mirian. Aquí estoy, hoy y siempre.
+
+                Con todo mi amor,
+
+                Kefren
+              </p>
+              <div class="letter-signature">
+                <div>
+                  <p class="sub">Con todo mi corazón,</p>
+                  <p class="sig-names">Mirian &amp; Kefren · Por siempre nosotros</p>
+                </div>
+                <p class="sig-date">17 · XII · 2026</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Historia -->
+      <section id="historia" class="container section-pad">
+        <div class="story-grid">
+          <div class="story-aside">
+            <figure>
+              <div class="media-frame square-4-3">
+                <img id="keepsake-photo" src="assets/diario-recuerdos.jpg" alt="Diario de recuerdos romántico" />
+              </div>
+              <figcaption class="caption-row">
+                <span class="caption">Fig. 2 — Memoria de 34 meses juntos.</span>
+                <label class="inline-upload">
+                  Cambiar foto
+                  <input type="file" id="keepsake-upload" accept="image/*" hidden />
+                </label>
+              </figcaption>
+            </figure>
+            <blockquote class="pull-quote">
+              “Amar es mirar atrás después de dos años y diez meses y sentir que cada día juntos valió infinitamente la pena.”
+            </blockquote>
+          </div>
+
+          <div>
+            <p class="label">Cuatro Capítulos de Nuestro Amor</p>
+            <h2>El comienzo</h2>
+            <div class="chapters">
+              <div class="chapter">
+                <div class="chapter-num">01.</div>
+                <div>
+                  <h3>El hogar que encontramos en nosotros</h3>
+                  <p class="chapter-sub">Comienzos que se volvieron destino</p>
+                  <p class="chapter-body">Desde aquel febrero en que nuestras manos se buscaron sin miedo, cada conversación nocturna y cada mirada cómplice fue tejiendo un refugio donde el mundo afuera deja de hacer ruido.</p>
+                </div>
+              </div>
+              <div class="chapter">
+                <div class="chapter-num">02.</div>
+                <div>
+                  <h3>Las risas cotidianas y la ternura</h3>
+                  <p class="chapter-sub">El milagro de lo simple</p>
+                  <p class="chapter-body">No hacen falta grandes escenarios cuando basta un abrazo tuyo al terminar el día, un café compartido sin prisa o esa risa tuya que lo ilumina todo en cuestión de segundos.</p>
+                </div>
+              </div>
+              <div class="chapter">
+                <div class="chapter-num">03.</div>
+                <div>
+                  <h3>Crecer juntos en cada estación</h3>
+                  <p class="chapter-sub">Dos años y diez meses de verdad</p>
+                  <p class="chapter-body">Treinta y cuatro meses nos enseñaron que amar también es cuidarse con paciencia, escucharse con el alma abierta y celebrar cada pequeño paso como una victoria compartida.</p>
+                </div>
+              </div>
+              <div class="chapter">
+                <div class="chapter-num">04.</div>
+                <div>
+                  <h3>Lo que aún nos espera por vivir</h3>
+                  <p class="chapter-sub">Rumbo a nuestro tercer año</p>
+                  <p class="chapter-body">Hoy, 17 de diciembre de 2026, miro todo lo que somos y siento la certeza más dulce: lo mejor de nuestra historia sigue escribiéndose cada mañana que despertamos eligiéndonos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galería -->
+      <section id="recuerdos" class="band">
+        <div class="container">
+          <div class="section-head">
+            <p class="label">Galería de Nuestro Amor</p>
+            <h2>Sube nuestras fotos y momentos favoritos</h2>
+          </div>
+
+          <div class="upload-bar">
+            <input type="text" id="mem-caption" placeholder="Ej. Nuestra cena de aniversario..." />
+            <input type="date" id="mem-date" value="2026-12-17" />
+            <label class="btn btn-primary btn-lg">
+              Subir imágenes
+              <input type="file" id="mem-upload" accept="image/*" multiple hidden />
+            </label>
+          </div>
+
+          <div id="gallery-grid" class="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- Cápsula del tiempo -->
+      <section id="capsula" class="container section-pad">
+        <div class="section-head">
+          <p class="label">Cápsula del Tiempo</p>
+          <h2>Cartas selladas para el próximo mes y aniversario</h2>
+        </div>
+
+        <div class="capsule-grid">
+          <form id="capsule-form" class="card-panel space-y">
+            <div class="two-col">
+              <select id="cap-from">
+                <option value="Mirian">De: Mirian</option>
+                <option value="Kefren">De: Kefren</option>
+              </select>
+              <select id="cap-to">
+                <option value="Kefren">Para: Kefren</option>
+                <option value="Mirian">Para: Mirian</option>
+                <option value="Nosotros">Para: Nosotros</option>
+              </select>
+            </div>
+            <input type="text" id="cap-title" required placeholder="Título (ej. Para nuestro mes 35)" />
+            <input type="date" id="cap-date" required value="2027-01-17" />
+            <textarea id="cap-body" rows="4" required placeholder="Escribe tu carta de amor..."></textarea>
+            <button type="submit" class="btn btn-primary btn-lg full">Sellar y guardar carta</button>
+          </form>
+
+          <div id="capsule-list" class="capsule-list"></div>
+        </div>
+      </section>
+
+      <!-- Razones -->
+      <section id="razones" class="band">
+        <div class="container medium">
+          <div class="section-head center">
+            <p class="label" id="reason-counter">Razón 1 de 12</p>
+            <h2>Por qué te amo hoy más que ayer</h2>
+          </div>
+
+          <div class="note-card center">
+            <p class="note-quote" id="reason-text"></p>
+            <div class="reason-actions">
+              <button type="button" class="btn btn-outline" id="prev-reason">Anterior</button>
+              <button type="button" class="btn btn-primary" id="next-reason">Siguiente razón</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nuestra Canción -->
+      <section id="cancion" class="container section-pad">
+        <div class="song-grid">
+          <div>
+            <p class="label accent">Banda Sonora de Nosotros</p>
+            <h2>Nuestra Canción</h2>
+            <p class="hero-text">
+              Cada nota de esta canción guarda lo que sentimos cuando nos abrazamos.
+              Dale play y léeme despacio mientras suena para Mirian y Kefren.
+            </p>
+            <div class="hero-actions">
+              <a
+                href="https://youtu.be/D-JZlWQI_Ns?si=B2PpuW3UU38g5_oi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-lg"
+              >
+                Abrir en YouTube
+              </a>
+            </div>
+          </div>
+
+          <div class="track-card" aria-label="Reproductor de Nuestra Canción">
+            <div class="track-top">
+              <div class="track-cover" id="track-cover">♥</div>
+              <div class="track-meta">
+                <p class="label">Pista Local · MP4</p>
+                <h3>Voy A Conquistar Tu Amor</h3>
+                <p class="track-artist">Johnny Rivera · Mirian &amp; Kefren</p>
+              </div>
+            </div>
+
+            <audio id="song-audio" preload="metadata" src="assets/nuestra-cancion.mp4"></audio>
+
+            <div class="track-controls">
+              <button type="button" class="btn btn-primary track-play" id="song-play-btn">
+                ▶ Reproducir
+              </button>
+              <div class="track-progress-wrap">
+                <input
+                  type="range"
+                  id="song-seek"
+                  class="track-seek"
+                  min="0"
+                  max="100"
+                  value="0"
+                  step="0.1"
+                  aria-label="Posición de la canción"
+                />
+                <div class="track-times">
+                  <span id="song-current">0:00</span>
+                  <span id="song-duration">0:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="track-bottom">
+              <label class="track-vol">
+                <span>Volumen</span>
+                <input type="range" id="song-volume" min="0" max="1" step="0.02" value="0.85" />
+              </label>
+              <span class="track-status" id="song-status">Listo en assets/nuestra-cancion.mp4</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Deseos -->
+      <section id="deseos" class="band border-top-only">
+        <div class="container narrow-mid">
+          <div class="section-head center">
+            <p class="label">Buzón de Hoy · 17 de Diciembre de 2026</p>
+            <p class="label">Dejemos nuestros deseos para nuestros futuros aniversarios ppumpis</p>
+            <h2>Carta de deseos para nuestro proximo mes</h2>
+          </div>
+          <form id="wish-form" class="wish-form">
+            <input id="wish-input" type="text" maxlength="140" placeholder="Ej. Tus sentimientos bb grrrr" />
+            <button type="submit" class="btn btn-primary btn-lg">Guardar deseo</button>
+          </form>
+          <div id="wishes-list" class="wishes-list" hidden></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">Mirian &amp; Kefren</p>
+        <p class="footer-meta">17 de febrero de 2024 · 17 de diciembre de 2026 · 2 años y 10 meses de amor</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
